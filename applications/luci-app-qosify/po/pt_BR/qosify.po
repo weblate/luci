@@ -3,11 +3,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: pt_BR\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Last-Translator: Marcus Gama <marcus.gama@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Volenski <volenski@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "openwrt/luciapplicationsqosify/pt_BR/>\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"PO-Revision-Date: 2026-12-17 23:58+0000\n"
+"PO-Revision-Date: 2026-12-25 13:34+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:1318
@@ -1051,7 +1051,7 @@ msgstr ""
 
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:867
 msgid "Restart"
-msgstr ""
+msgstr "Reiniciar"
 
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:1404
 msgid "Restore"
@@ -1180,7 +1180,7 @@ msgstr ""
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:1045
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/status/include/75_qosify.js:80
 msgid "Status"
-msgstr "Estado"
+msgstr "Status"
 
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:959
 msgid "Status Unknown"
@@ -1248,7 +1248,7 @@ msgstr ""
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:1029
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/status/include/75_qosify.js:26
 msgid "Unknown"
-msgstr ""
+msgstr "Desconhecido"
 
 #: applications/luci-app-qosify/htdocs/luci-static/resources/view/qosify/main.js:507
 msgid "Unknown class/DSCP target: %s"

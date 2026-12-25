@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-16 18:07+0000\n"
+"PO-Revision-Date: 2026-12-25 14:36+0000\n"
 "Last-Translator: TCP <tcp@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/openwrt/luciapplicationsadblock/zh_Hant/>\n"
@@ -421,7 +421,7 @@ msgstr "下載工具"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:75
 msgid "Duplicate feed name: %s"
-msgstr "重複的訂閱源名稱：%s"
+msgstr "重複的訂閱源名稱: %s"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:452
 msgid "E-Mail Notification"
@@ -749,20 +749,18 @@ msgid "Invalid characters in the tcpdump filter expression!"
 msgstr "tcpdump 篩選表達式中含有無效字元！"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
-#, fuzzy
 msgid "Invalid feed entry: %s"
-msgstr "無效的訂閱源條目：%s"
+msgstr "無效訂閱源條目: %s"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:40
-#, fuzzy
 msgid "Invalid feed name: %s"
-msgstr "無效的訂閱源名稱：%s"
+msgstr "無效訂閱源名稱: %s"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:53
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:98
 #, fuzzy
 msgid "Invalid input, please submit a single valid (sub-)domain."
-msgstr "輸入無效，請提交一個有效的（子）網域。"
+msgstr "無效輸入，請提交一個有效的 (子) 網域。"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:805
 msgid "Jail Mode"
@@ -1323,9 +1321,8 @@ msgid "Upload"
 msgstr "上傳"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:151
-#, fuzzy
 msgid "Upload of the custom feed file failed: %s"
-msgstr "上載自訂資料源檔案失敗：%s"
+msgstr "上傳自訂訂閱源檔案失敗: %s"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:256
 msgid "Varying"
@@ -1399,7 +1396,7 @@ msgstr "新的"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:185
 msgid "online documentation"
-msgstr "線上文件"
+msgstr "線上說明文件"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:773
 msgid "raw"

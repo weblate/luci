@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2009-06-10 03:41+0200\n"
-"PO-Revision-Date: 2026-12-18 23:56+0000\n"
-"Last-Translator: Marcus Gama <marcus.gama@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 13:33+0000\n"
+"Last-Translator: Volenski <volenski@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "openwrt/luci/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -2000,7 +2000,7 @@ msgstr "BSSID"
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:14
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:48
 msgid "Back to Overview"
-msgstr "Voltar para Visão Geral"
+msgstr "Voltar para Visão geral"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:875
 msgid "Back to peer configuration"
@@ -3109,7 +3109,7 @@ msgstr "País"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1073
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:184
 msgid "Country Code"
-msgstr "Código do País"
+msgstr "Código do país"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1076
 msgid "Coverage cell density"
@@ -3668,7 +3668,7 @@ msgstr "Dispositivo \"%h\""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1039
 msgid "Device Configuration"
-msgstr "Configuração do Dispositivo"
+msgstr "Configuração do dispositivo"
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:88
 msgid "Device Identifier"
@@ -4117,7 +4117,7 @@ msgstr "Não avisar quando existirem inconsistências no ifconfig"
 
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:152
 msgid "Down"
-msgstr "Abaixo"
+msgstr "Inativo"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3544
 msgid "Download"
@@ -5722,7 +5722,7 @@ msgstr "Configurações gerais"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1043
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1115
 msgid "General Setup"
-msgstr "Configuração Geral"
+msgstr "Configuração geral"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:453
 msgid "General device options"
@@ -7057,7 +7057,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1111
 msgid "Interface Configuration"
-msgstr "Configuração da Interface"
+msgstr "Configuração da interface"
 
 #: protocols/luci-proto-xfrm/htdocs/luci-static/resources/protocol/xfrm.js:39
 msgid "Interface ID"
@@ -9036,7 +9036,7 @@ msgstr "Migração da configuração do ifname da rede"
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:57
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:62
 msgid "Network interface"
-msgstr "Interfaces de rede"
+msgstr "Interface de rede"
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:173
 msgid "Network-assigned"
@@ -9775,7 +9775,7 @@ msgstr "Validação do Canal Operacional"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1060
 msgid "Operating frequency"
-msgstr "Frequência de Operação"
+msgstr "Frequência de operação"
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:100
 msgid "Operator"
@@ -10964,7 +10964,7 @@ msgstr "Processos"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:67
 msgid "Prot."
-msgstr "Protocolo"
+msgstr "Prot."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:164
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:681
@@ -13390,7 +13390,7 @@ msgstr "Limite de inatividade da estação"
 #: modules/luci-mod-status/ucode/template/admin_status/index.ut:9
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/plugins.js:95
 msgid "Status"
-msgstr "Estado"
+msgstr "Status"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:320
 msgid "Status file format version"
@@ -14435,8 +14435,8 @@ msgid ""
 "The system is erasing the configuration partition now and will reboot itself "
 "when finished."
 msgstr ""
-"O sistema agora está apagando a partição da configuração e irá reiniciar "
-"quando for concluído."
+"O sistema está apagando a partição de configuração agora e será reiniciado "
+"automaticamente ao concluir."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:322
 msgid ""
@@ -15022,7 +15022,7 @@ msgstr "Identificador do túnel"
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3134
 #: modules/luci-compat/luasrc/model/network.lua:1431
 msgid "Tunnel Interface"
-msgstr "Interface de Tunelamento"
+msgstr "Interface de túnel"
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/464xlat.js:44
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/dslite.js:57
@@ -15344,7 +15344,7 @@ msgstr "Par sem título"
 
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:151
 msgid "Up"
-msgstr "Acima"
+msgstr "Ativo"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5325
 msgid "Upload"
@@ -16157,11 +16157,11 @@ msgstr "Rede Wi-Fi"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:926
 msgid "Wireless Overview"
-msgstr "Visão Geral do Wi-Fi"
+msgstr "Visão geral do Wi-Fi"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1116
 msgid "Wireless Security"
-msgstr "Segurança da Rede Sem Fio"
+msgstr "Segurança da rede Wi-Fi"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:908
 msgid "Wireless configuration migration"

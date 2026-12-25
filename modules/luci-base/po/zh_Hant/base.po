@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-12-16 18:07+0000\n"
+"PO-Revision-Date: 2026-12-25 14:36+0000\n"
 "Last-Translator: TCP <tcp@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/openwrt/luci/zh_Hant/>\n"
@@ -1295,7 +1295,7 @@ msgid ""
 "by default only in Compatibility Mode on a Wi-Fi 7 (EHT) radio, disabled "
 "otherwise."
 msgstr ""
-"公告 SAE-EXT-KEY AKM（使用群組相關雜湊值的 SAE）。此為 Wi-Fi 7 (EHT) 的強制規"
+"公告 SAE-EXT-KEY AKM (使用群組相關雜湊值的 SAE)。此為 Wi-Fi 7 (EHT) 的強制規"
 "範，其餘情況下為建議使用，但部分用戶端在宣告此機制時會有異常行為，特別是與 "
 "802.11r 快速漫遊一同使用時。僅在 Wi-Fi 7 (EHT) 相容模式下預設啟用，其餘情況下"
 "預設停用。"
@@ -4323,7 +4323,7 @@ msgstr "啟用 NTP 用戶端"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:999
 msgid "Enable OpenSSL hardware crypto engines"
-msgstr "開啟 OpenSSL 硬體加密引擎"
+msgstr "啟用 OpenSSL 硬體加密引擎"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:681
 msgid "Enable Path MTU discovery"
@@ -4713,8 +4713,8 @@ msgid ""
 "Exempt {loopback_slash_8_v4} and {localhost_v6} from rebinding checks, e.g. "
 "for <abbr title=\"Real-time Block List\">RBL</abbr> services."
 msgstr ""
-"免除 {loopback_slash_8_v4} 和 {localhost_v6} 重新繫結攻擊檢查，例如用於 "
-"<abbr title=\"即時黑洞清單\">RBL</abbr> 服務。"
+"對 {loopback_slash_8_v4} 和 {localhost_v6} 免除重新繫結檢查，例如用於 <abbr "
+"title=\"即時黑洞清單\">RBL</abbr> 服務。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:485
 msgid "Existing device"
@@ -4722,7 +4722,7 @@ msgstr "現有裝置"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:1175
 msgid "Exit on TLS negotiation failure"
-msgstr "TLS 交涉失敗後退出"
+msgstr "TLS 協商失敗時結束"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:218
 msgid "Expand hosts"
@@ -4972,7 +4972,7 @@ msgid ""
 "File listing upstream resolvers, optionally domain-specific, e.g. "
 "{servers_file_entry01}, {servers_file_entry02}."
 msgstr ""
-"列出上游解析器檔案，可選擇特定於域的，例如 {servers_file_entry01}，"
+"列出上游解析器檔案，可選擇按網域指定，例如 {servers_file_entry01}，"
 "{servers_file_entry02}。"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3190
@@ -4994,7 +4994,7 @@ msgstr "檔案名稱"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:522
 msgid "Filename of the boot image advertised to clients."
-msgstr "給用戶端的引導映像檔名稱。"
+msgstr "向用戶端通告的引導映像檔名稱。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:335
 msgid "Files"
@@ -5273,8 +5273,8 @@ msgid ""
 "messages received on the designated master interface to downstream "
 "interfaces."
 msgstr ""
-"轉送指定主介面收到的 <abbr title=\"路由器公告，ICMPv6 類型 134\">RA</abbr> 訊"
-"息至下游介面。"
+"將指定主介面收到的 <abbr title=\"路由器公告，ICMPv6 類型 134\">RA</abbr> 訊息"
+"轉送至下游介面。"
 
 #: protocols/luci-proto-relay/htdocs/luci-static/resources/protocol/relay.js:164
 msgid "Forward DHCP traffic"
@@ -5504,7 +5504,7 @@ msgstr "產生預先共用金鑰"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:667
 msgid "Generates a configuration suitable for import on a WireGuard peer"
-msgstr "產生適合在 WireGuard 對等點上匯入的配置"
+msgstr "產生可在 WireGuard 對等點匯入的配置"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:800
 msgid "Generating QR code…"
@@ -5516,7 +5516,7 @@ msgstr "常駐程式化前從檔案取得憑證密碼"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:169
 msgid "Given password confirmation did not match, password not changed!"
-msgstr "輸入的密碼確認不匹配，密碼未變更！"
+msgstr "輸入的確認密碼不匹配，密碼未變更！"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:161
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/plugins.js:58
@@ -5949,7 +5949,7 @@ msgstr "ICMPv6 類型"
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:128
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:128
 msgid "ID used to identify the VXLAN uniquely"
-msgstr "用於辨識 VXLAN 的唯一 ID"
+msgstr "用於唯一識別 VXLAN 的 ID"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:816
 msgid "IGMP reports"
@@ -6387,7 +6387,7 @@ msgstr ""
 msgid ""
 "If set, downstream subnets are only allocated from the given IPv6 prefix "
 "classes."
-msgstr "若設定，則僅從指定的 IPv6 首碼中分配下游子網路。"
+msgstr "若設定，下游子網路僅從指定的 IPv6 首碼中分配。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:223
 msgid "If set, the meaning of the match options is inverted"
@@ -6500,8 +6500,8 @@ msgid ""
 "In bridged LAN setups it is advisable to enable the bridge loop avoidance in "
 "order to avoid broadcast loops that can bring the entire LAN to a standstill."
 msgstr ""
-"在橋接 LAN 設定中，建議啟用橋接迴圈避免功能，以避免可能導致整個 LAN 癱瘓的廣"
-"播迴圈。"
+"在橋接 LAN 設定中，建議啟用橋接迴圈避免功能，以避免廣播迴圈癱瘓整個 LAN 網路"
+"。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:689
 msgid "In order to Set this Tag"
@@ -6681,7 +6681,7 @@ msgstr "安裝擴充協定..."
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:573
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1104
 msgid "Instance"
-msgstr "實例"
+msgstr "執行個體"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:140
 msgctxt "WireGuard instance heading"
@@ -6835,8 +6835,8 @@ msgid ""
 "value, an administrator may tune the number of IGMP messages on the subnet; "
 "larger values cause IGMP Queries to be sent less often"
 msgstr ""
-"一般多播查詢的間隔 (釐秒)。變更此值管理員可以調整子網路上 IGMP 訊息的數量；較"
-"大的值會導致 IGMP 查詢發送的頻率較低"
+"一般多播查詢的間隔 (釐秒)。管理員可以調整此值以控制子網路上 IGMP 訊息的數量；"
+"數值越大， IGMP 查詢發送的頻率越低"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1049
 msgid "Interval in seconds for STP hello packets"
@@ -7451,7 +7451,7 @@ msgstr "監聽介面"
 msgid ""
 "Listen on up to 10 IPs on the given interface or, if unspecified, on all "
 "interfaces"
-msgstr "監聽給定介面上最多 10 個 IP 位址，若未指定則監聽所有介面"
+msgstr "指定介面最多監聽 10 個 IP 位址，若未指定則監聽所有介面"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:23
 msgid "Listen only on the given interface or, if unspecified, on all"
@@ -7685,7 +7685,7 @@ msgstr "記錄事件「<strong>%h</strong>...」"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:409
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:762
 msgid "Log facility"
-msgstr "紀錄設施"
+msgstr "紀錄類別"
 
 #: modules/luci-base/ucode/template/sysauth.ut:75
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:72
@@ -8105,7 +8105,7 @@ msgstr "首碼最大有效生命週期。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:632
 msgid "May prevent VoIP or other services from working."
-msgstr "可能會阻止 VoIP 或其他服務運作。"
+msgstr "可能會導致 VoIP 或其他服務故障。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:137
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:198
@@ -8779,10 +8779,10 @@ msgid ""
 "switch ports. Bridges containing wireless, tunnel, VLAN sub-interfaces or "
 "other virtual members are intentionally excluded."
 msgstr ""
-"未找到可使用交換器模式設定的橋接器。此檢視需要一個已啟用 VLAN 篩選的橋接器"
-"（可直接啟用或透過橋接器 VLAN 區域間接啟用），且所有成員連接埠皆須為實體乙太"
-"網路或 DSA 交換器連接埠。包含無線、隧道、VLAN 子介面或其他虛擬成員的橋接器不"
-"支援此設定，將被排除。"
+"未找到可使用交換器模式設定的橋接器。此檢視需要一個已啟用 VLAN 篩選的橋接器 "
+"(可直接啟用或透過橋接器 VLAN 區域間接啟用)，且所有成員連接埠皆須為實體乙太網"
+"路或 DSA 交換器連接埠。包含無線、隧道、VLAN 子介面或其他虛擬成員的橋接器不支"
+"援此設定，將被排除。"
 
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:70
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:203
@@ -9387,7 +9387,7 @@ msgstr "選項「%s」包含無效的輸入值。"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2181
 msgid "Option \"%s\" must not be empty."
-msgstr "選項「%s」必須非空。"
+msgstr "選項「%s」不能空白。"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5519
 msgid "Option changed"
@@ -10179,7 +10179,7 @@ msgstr "請開啟下拉選單，選擇或輸入 Batman VLAN 裝置名稱。"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:57
 msgid "Please review the configuration via the legacy"
-msgstr "請透過舊版"
+msgstr "請透過舊版介面檢查設定"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5229
 msgid "Please select the file to upload."
@@ -10233,7 +10233,7 @@ msgstr "原則"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:350
 msgid "Policy level over usage of external programs and scripts"
-msgstr "外部程式和指令碼超出了策略允許的使用範圍"
+msgstr "外部程式及指令碼的使用策略等級"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:716
 msgctxt "Chain hook policy"
@@ -11438,7 +11438,7 @@ msgstr "重啟無線介面"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:398
 msgid "Restore"
-msgstr "恢復"
+msgstr "復原"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid "Restore backup"
@@ -11446,7 +11446,7 @@ msgstr "恢復備份"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:1316
 msgid "Restrict the allowed ciphers to be negotiated"
-msgstr "限制允許的交涉加密演算法"
+msgstr ""
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:1121
 msgid "Retransmit timeout on TLS control channel"
@@ -12140,7 +12140,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:410
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:763
 msgid "Set log class/facility for syslog entries."
-msgstr "設定系統紀錄條目的類別/設施。"
+msgstr "設定系統紀錄條目類別。"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:532
 msgid "Set output verbosity"
@@ -12330,7 +12330,7 @@ msgid ""
 "mode for this SSID. The advertised bitmap is derived from the encryption "
 "mode."
 msgstr ""
-"訊號切換停用（WPA3 規範 v3.5 第 13 節），使已連線過一次的用戶端不再為此 SSID "
+"訊號切換停用 (WPA3 規範 v3.5 第 13 節)，使已連線過一次的用戶端不再為此 SSID "
 "降級至較弱的安全模式，所公告的位元圖由加密模式決定。"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:262
@@ -15763,7 +15763,7 @@ msgstr "已過期"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:259
 msgid "facility:"
-msgstr "設施:"
+msgstr "類別:"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:279
 msgid "fault"
